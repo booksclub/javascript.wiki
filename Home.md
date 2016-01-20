@@ -14,11 +14,11 @@ Welcome to the javascript wiki!
 		tmp1.parent().append(tmp1.prop("outerHTML"));
 		return false;
 	}
-例：<table>
+例：<!--<table>
        <tr><td>test</td>
            <td><a onclick = "add_item(this)";>添加</a>
            <a onclick = "del_item(this)">删除</a> </td>
        </tr>
-</table>
+</table>-->
 
 	
